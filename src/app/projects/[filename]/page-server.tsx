@@ -8,13 +8,14 @@ import { stringFromTinaAst } from "../utils/string-from-tina-ast";
 // Styles
 import s from "./project-entry.module.css";
 // Types
-import { ProjectQuery } from "../../../../tina/__generated__/types";
+import type { ProjectQuery } from "../../../../tina/__generated__/types";
+import type { TinaMarkdownContent } from "tinacms/dist/rich-text";
 
 export default function PageServer({ data }: { data: ProjectQuery }) {
 	const { body, title, images, date, dateString } = data.project;
 
 	const dateDisplay = dateString ? dateString : null;
-	const bodyContentString = stringFromTinaAst(body);
+	const bodyContentString = body ? stringFromTinaAst(body) : "";
 	const hasBodyContent = bodyContentString.trim() !== "";
 
 	return (
@@ -42,7 +43,9 @@ export default function PageServer({ data }: { data: ProjectQuery }) {
 
 			{hasBodyContent ? (
 				<div className={s.projectBody}>
-					<MarkdownContent content={body} />
+					<MarkdownContent
+						content={body as TinaMarkdownContent | TinaMarkdownContent[]}
+					/>
 				</div>
 			) : null}
 
