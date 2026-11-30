@@ -1,13 +1,33 @@
 ---
+categories:
+  - gardening
 title: Evening Primrose
 coverImage: /uploads/blog/evening-primrose/evening-primrose-image1.jpeg
 date: 2026-11-14T13:55:34.812Z
 author: Don Whitred
-categories:
-  - gardening
 ---
 
 Evening primrose (Oenothera biennis) is a striking plant known for its delicate yet showy yellow blooms. While many appreciate its ornamental appeal, it's also seen by some as an [invasive weed](https://www.thespruce.com/pictures-of-weeds-4069715) due to its vigorous growth. This North American native thrives when planted in late fall, growing rapidly and eventually blooming each summer from its second year onward. Its fragrant, four-petaled flowers sit atop leafy, branched stems, adding a charming touch to any garden.
+
+## **Pollinators Attracted to Evening Primrose**
+
+Evening primrose attracts a wide variety of nocturnal and diurnal pollinators due to its lemon-scented, cup-shaped yellow flowers that open around dusk
+
+#### *Primary Pollinators*
+
+&#x20;   • Nocturnal Moths: The primary pollinators are night-flying moths—including the white-lined sphinx, nessus sphinx, and green-banded day sphinx—which locate the pale, luminescent blossoms in the dark.
+
+&#x20;   • Specialist & Generalist Bees: Visited by numerous native bees, including specialist species like the primrose sweat bee and other native and honey bees gathering early-morning nectar before the flowers close.
+
+&#x20;   • Hummingbirds: Attracted to the flower's rich nectar during late afternoon and early morning hours.
+
+&#x20;   • Bats: Attracted to the night-blooming, fragrant flowers for nectar feeding.
+
+#### *Host Plant & Wildlife Value*
+
+&#x20;   • Caterpillar Host: Serves as a larval host plant for roughly 19 Lepidoptera species, most notably the primrose moth (Schinia florida).
+
+&#x20;   • Birds: Late-summer seed capsules feed songbirds and goldfinches, while dried stalks provide nesting and perching sites.
 
 | **Common Name**     | Evening primrose, common evening primrose, fever plant, cure-all |
 | ------------------- | ---------------------------------------------------------------- |
@@ -27,10 +47,10 @@ Evening primrose (Oenothera biennis) is a striking plant known for its delicate 
 
 Here are the main care requirements for growing evening primrose:
 
-- Plant in well-draining soil with full sun exposure.
-- Prefers loamy or sandy soil.
-- Water regularly, but keep an eye out for root rot from overwatering.
-- Does not require pruning, but snipping spent blossoms is welcome.
+* Plant in well-draining soil with full sun exposure.
+* Prefers loamy or sandy soil.
+* Water regularly, but keep an eye out for root rot from overwatering.
+* Does not require pruning, but snipping spent blossoms is welcome.
 
 ![Evening Primrose](/uploads/blog/evening-primrose/evening-primrose-image1.jpeg)
 
